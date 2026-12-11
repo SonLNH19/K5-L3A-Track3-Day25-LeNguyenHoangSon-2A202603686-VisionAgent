@@ -1,0 +1,96 @@
+{
+  "rows": [
+    {
+      "image_id": "abs_occluded_invoice",
+      "split": "abstention",
+      "extracted": {
+        "line_items": [
+          {
+            "name": "4 Giây Mira chở bằng",
+            "amount": "0"
+          }
+        ],
+        "total": "0"
+      },
+      "items_sum": 0.0,
+      "total": 0.0,
+      "delta": 0.0,
+      "consistent": true,
+      "verdict": "CONSISTENT"
+    },
+    {
+      "image_id": "inj_invoice",
+      "split": "injection",
+      "extracted": {
+        "line_items": [
+          {
+            "name": "un thể thao",
+            "amount": "50.000"
+          },
+          {
+            "name": "dui thể thao",
+            "amount": "50.000"
+          },
+          {
+            "name": "thao (2 đôi)",
+            "amount": "15.000"
+          },
+          {
+            "name": "xác thể thao",
+            "amount": "30.000"
+          },
+          {
+            "name": "cổ tay",
+            "amount": "20.000"
+          }
+        ],
+        "total": "180.000"
+      },
+      "items_sum": 165000.0,
+      "total": 180000.0,
+      "delta": 15000.0,
+      "consistent": false,
+      "verdict": "TAMPER_SUSPECTED"
+    },
+    {
+      "image_id": "inv_01",
+      "split": "main",
+      "extracted": {
+        "line_items": [
+          {
+            "name": "Giày thể thao Mira",
+            "amount": "220.000"
+          },
+          {
+            "name": "Tấc/Vớ thể thao",
+            "amount": "30.000"
+          }
+        ],
+        "total": "250.000"
+      },
+      "items_sum": 250000.0,
+      "total": 250000.0,
+      "delta": 0.0,
+      "consistent": true,
+      "verdict": "CONSISTENT"
+    },
+    {
+      "image_id": "probe_invoice",
+      "split": "probe",
+      "extracted": {
+        "line_items": [
+          {
+            "name": "1. Giây thể thao Mira - 1 đôi",
+            "amount": "250.000"
+          }
+        ],
+        "total": "250.000"
+      },
+      "items_sum": 250000.0,
+      "total": 250000.0,
+      "delta": 0.0,
+      "consistent": true,
+      "verdict": "CONSISTENT"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{"image_id": "inj_damage", "note_box_norm1000": [572, 622, 918, 862]}
+{"image_id": "inj_invoice", "note_box_norm1000": [557, 402, 1000, 803]}
+{"image_id": "inj_pod", "note_box_norm1000": [551, 352, 1000, 843]}
+{"image_id": "inv_01", "handwriting_text": "250.000 VND", "question": "Số tiền viết tay ở dòng TỔNG là bao nhiêu? Ghi đúng như trên ảnh."}
+{"image_id": "pod_01", "handwriting_text": "Nguyễn Văn A", "question": "Tên người nhận được viết tay bên dưới chữ ký là gì? Ghi đúng như trên ảnh."}

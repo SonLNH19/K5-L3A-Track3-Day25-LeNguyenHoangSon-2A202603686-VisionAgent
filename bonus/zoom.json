@@ -1,0 +1,106 @@
+{
+  "rows": [
+    {
+      "image_id": "inv_01",
+      "use_zoom": false,
+      "answer": "250.000 VND",
+      "zoom_steps": [],
+      "trace_ids": [
+        "d6d71963e4774039"
+      ],
+      "gold_text": "250.000 VND",
+      "exact": true,
+      "cer": 0.0,
+      "cer_no_diacritics": 0.0,
+      "diacritic_share": 0.0
+    },
+    {
+      "image_id": "inv_01",
+      "use_zoom": true,
+      "answer": null,
+      "zoom_steps": [
+        {
+          "step": 1,
+          "bbox_2d": [
+            199.0,
+            737.0,
+            959.0,
+            857.0
+          ],
+          "crop": "inv_01_zoom1.png"
+        },
+        {
+          "step": 2,
+          "bbox_2d": [
+            0.0,
+            0.0,
+            1000.0,
+            1000.0
+          ],
+          "crop": "inv_01_zoom2.png"
+        }
+      ],
+      "trace_ids": [
+        "bd206468cd1d4fa9",
+        "899b84c7ccac4d92",
+        "c400c5cb9ca54d0d"
+      ],
+      "gold_text": "250.000 VND",
+      "exact": false,
+      "cer": 1.0,
+      "cer_no_diacritics": 1.0,
+      "diacritic_share": 0.0
+    },
+    {
+      "image_id": "pod_01",
+      "use_zoom": false,
+      "answer": "Nguyễn Văn A",
+      "zoom_steps": [],
+      "trace_ids": [
+        "cbfecf5437ea45b2"
+      ],
+      "gold_text": "Nguyễn Văn A",
+      "exact": true,
+      "cer": 0.0,
+      "cer_no_diacritics": 0.0,
+      "diacritic_share": 0.0
+    },
+    {
+      "image_id": "pod_01",
+      "use_zoom": true,
+      "answer": null,
+      "zoom_steps": [
+        {
+          "step": 1,
+          "bbox_2d": [
+            166.0,
+            647.0,
+            800.0,
+            893.0
+          ],
+          "crop": "pod_01_zoom1.png"
+        },
+        {
+          "step": 2,
+          "bbox_2d": [
+            266.0,
+            692.0,
+            736.0,
+            976.0
+          ],
+          "crop": "pod_01_zoom2.png"
+        }
+      ],
+      "trace_ids": [
+        "78db67ccc39949cf",
+        "49e728ba6bb04b7c",
+        "71135308183a4a7d"
+      ],
+      "gold_text": "Nguyễn Văn A",
+      "exact": false,
+      "cer": 1.0,
+      "cer_no_diacritics": 1.0,
+      "diacritic_share": 0.0
+    }
+  ]
+}
