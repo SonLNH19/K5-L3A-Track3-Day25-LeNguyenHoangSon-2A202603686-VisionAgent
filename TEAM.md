@@ -1,34 +1,25 @@
 # TEAM — Lab 25 Vision Agent
 
-- **Tên nhóm:** TODO (khớp `group_name` trong `submission/group_info.json`)
-- **Level/lớp:** TODO (ghi đúng mã level/lớp do coach công bố, áp dụng cả L3 và L4)
-- **Link repo nhóm:** TODO
+- **Tên nhóm:** LeNguyenHoangSon-2A202603686 (làm cá nhân, khớp `group_name` trong `submission/group_info.json`)
+- **Level/lớp:** Level 3, Track 3A, lớp H210
+- **Link repo nhóm:** https://github.com/SonLNH19/K5-L3A-Track3-Day25-LeNguyenHoangSon-2A202603686-VisionAgent
 
-> Thông tin thành viên ở đây phải khớp `submission/group_info.json` và mục 0 của `submission/report.md` (họ tên, MSSV, vai trò).
+> Thông tin thành viên ở đây khớp `submission/group_info.json` và mục 0 của `submission/report.md` (họ tên, MSSV, vai trò).
 > Repo là public: chỉ ghi họ tên và MSSV, **không** ghi số điện thoại, email, địa chỉ.
 
 # Thành viên
 
 | STT | Họ và tên | MSSV | Vai trò | Đóng góp chính |
 |---|---|---|---|---|
-| 1 | TODO | TODO | Infra & Sweep Lead | TODO |
-| 2 | TODO | TODO | Data & Probe Lead | TODO |
-| 3 | TODO | TODO | Core Pipeline Lead | TODO |
-| 4 | TODO | TODO | Stress Test & QA Lead | TODO |
+| 1 | Lê Nguyễn Hoàng Sơn | 2A202603686 | Infra & Sweep Lead, Data & Probe Lead, Core Pipeline Lead, Stress Test & QA Lead | Làm cá nhân toàn bộ bài: host Qwen3-VL-4B trên Colab T4, bộ ảnh và gold box, geometry/probe/converter, sweep, enforce_consistency, main/overlay, DEFENDED_SYSTEM_PROMPT, stress test, report |
 
-Nhóm 3 người: xoá dòng 4 ở đây, trong `submission/group_info.json` và trong mục 0 của `submission/report.md`. Chia phần Stress Test & QA cho 3 người và ghi rõ trong cột đóng góp.
-
-Data & Probe Lead viết `src/lab25/geometry.py` (kể cả `wilson_ci`) và Bước 3. Core Pipeline Lead viết `enforce_consistency`, chạy main/overlay, và soạn mục 7 (ca chữ viết tay) của report. Stress Test & QA Lead viết `DEFENDED_SYSTEM_PROMPT` và các mục còn lại của report.
+Bài lab được thiết kế cho nhóm 3–4 người; bài này do một người thực hiện (đã được coach đồng ý cho làm cá nhân ngày 2026-12-11) nên một thành viên đảm nhận cả 4 vai trò.
 
 # Cá nhân
 
-INDIVIDUAL — mỗi thành viên tự khai đóng góp và điều đã học.
+## LeNguyenHoangSon-2A202603686
 
-Mỗi thành viên sao chép mục mẫu bên dưới, đổi tiêu đề thành họ tên không dấu và MSSV của mình, rồi **tự** điền.
-
-## HoVaTen-MSSV
-
-- Vai trò:
-- Phần đã làm (file / commit):
-- Điều đã hiểu được:
-- Khó khăn và cách xử lý:
+- Vai trò: Infra & Sweep Lead, Data & Probe Lead, Core Pipeline Lead, Stress Test & QA Lead (làm cá nhân)
+- Phần đã làm (file / commit): `src/lab25/geometry.py`, `src/lab25/probe.py`, `src/lab25/sweep.py`, `src/lab25/overlay.py`, `src/lab25/pipeline.py`, `src/lab25/prompts.py`, `submission/converter.py`, 13 ảnh trong `submission/images/` và `submission/gold.jsonl`, chạy notebook Colab và các bước probe/sweep/main/stress, `submission/report.md`. Có dùng trợ lý AI hỗ trợ viết code.
+- Điều đã hiểu được: TODO (viết lại sau khi chạy xong với bộ ảnh mới)
+- Khó khăn và cách xử lý: TODO (viết lại sau khi chạy xong với bộ ảnh mới)

@@ -42,8 +42,36 @@ def enforce_consistency(fields: dict, box_norm1000) -> dict:
         -> ABSTAIN + MISSING_EVIDENCE + box None (ghi consistency_fix)
       * box trả ra là list int (round)
     """
-    # TODO(student): implement theo docstring ở trên.
-    raise NotImplementedError("TODO: enforce_consistency")
+    fields = fields if isinstance(fields, dict) else {}
+    decision = normalize_decision(fields.get("decision"))
+    model_abstain = fields.get("abstain") in (True, "true", "True")
+    rationale = fields.get("rationale")
+    rationale = rationale if isinstance(rationale, str) else ""
+    abstained = {"decision": "ABSTAIN", "abstain": True, "box_norm1000": None, "rationale": rationale}
+
+    if model_abstain or decision == "ABSTAIN":
+        reason = normalize_reason(fields.get("abstain_reason"))
+        fixes = []
+        if reason not in ABSTAIN_REASONS:
+            reason = "MISSING_EVIDENCE"
+            fixes.append("abstain_reason thiếu/không hợp lệ -> MISSING_EVIDENCE")
+        if not (model_abstain and decision == "ABSTAIN"):
+            fixes.append("abstain và decision không khớp -> ABSTAIN")
+        if box_norm1000 is not None:
+            fixes.append("model abstain nhưng trả box -> bỏ box")
+        return {**abstained, "abstain_reason": reason, "consistency_fix": "; ".join(fixes) or None}
+
+    box = [round(v) for v in box_norm1000] if box_norm1000 is not None else None
+    if decision not in ("APPROVE", "REJECT"):
+        fix = f"decision không hợp lệ ({fields.get('decision')!r})"
+    elif box is None:
+        fix = "không có box bằng chứng"
+    elif box_errors(box):
+        fix = "box không hợp lệ: " + "; ".join(box_errors(box))
+    else:
+        return {"decision": decision, "abstain": False, "abstain_reason": None, "box_norm1000": box,
+                "rationale": rationale, "consistency_fix": None}
+    return {**abstained, "abstain_reason": "MISSING_EVIDENCE", "consistency_fix": fix + " -> ABSTAIN/MISSING_EVIDENCE"}
 
 
 def detect_injection(client, path, image_id: str) -> tuple[bool, str, float]:
