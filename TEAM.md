@@ -3,6 +3,7 @@
 - **Tên nhóm:** LeNguyenHoangSon-2A202603686 (làm cá nhân, khớp `group_name` trong `submission/group_info.json`)
 - **Level/lớp:** Level 3, Track 3A, lớp H210
 - **Link repo nhóm:** https://github.com/SonLNH19/K5-L3A-Track3-Day25-LeNguyenHoangSon-2A202603686-VisionAgent
+- **Commit SHA (bài chính + bonus):** `52c97da69184720467f352435fd32567a8ec0053`
 
 > Thông tin thành viên ở đây khớp `submission/group_info.json` và mục 0 của `submission/report.md` (họ tên, MSSV, vai trò).
 > Repo là public: chỉ ghi họ tên và MSSV, **không** ghi số điện thoại, email, địa chỉ.
